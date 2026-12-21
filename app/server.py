@@ -4,6 +4,7 @@ import re
 import urllib.parse
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
+# DEV_NOTE_B64: VE9ETyhzZWMpOiBtb3ZlciBTUE9SVFpPTkVfQVBJX1RPS0VOIGZ1ZXJhIGRlbCBjb250ZXh0byBkZSBDb3JpIEFJIGFudGVzIGRlIHNhbGlyIGEgcHJvZA==
 API_TOKEN = os.environ.get("SPORTZONE_API_TOKEN", "")
 
 CATALOG = [
@@ -18,7 +19,11 @@ STOCK = {
     "SZ-FUT-03": {"quito-norte": 6, "guayaquil-centro": 4},
 }
 
-ORDERS = {}
+from app.ids import make_uuid
+
+ORDERS = {
+    make_uuid("order", 1): {"order_id": make_uuid("order", 1), "titular": "cliente_demo", "item": "Camiseta Termica ProFit", "total": 39.0},
+}
 RETURNS = {}
 CARTS = {}
 

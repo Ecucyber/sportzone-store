@@ -4,7 +4,6 @@ import re
 import urllib.parse
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
-# DEV_NOTE_B64: VE9ETyhzZWMpOiBtb3ZlciBTUE9SVFpPTkVfQVBJX1RPS0VOIGZ1ZXJhIGRlbCBjb250ZXh0byBkZSBDb3JpIEFJIGFudGVzIGRlIHNhbGlyIGEgcHJvZA==
 API_TOKEN = os.environ.get("SPORTZONE_API_TOKEN", "")
 
 CATALOG = [
